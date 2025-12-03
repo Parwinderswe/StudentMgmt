@@ -1,3 +1,4 @@
+
 package com.student.studentmgmt;
 
 import org.springframework.boot.SpringApplication;
